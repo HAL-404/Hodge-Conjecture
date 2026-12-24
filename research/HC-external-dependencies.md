@@ -59,3 +59,37 @@ Status: Citation and principal hypotheses verified.
 The marked-lattice identification and global
 metaplectic compatibility remain separate
 proof obligations.
+
+## Weil scalar phase audit
+
+Source:
+Andre Weil (1964), Sections IV.2-IV.4,
+especially numbered sections 43-45.
+
+The character defining the metaplectic double cover
+restricts to the square character on the central circle.
+
+For a scalar normalized substitution operator D(h),
+Fourier conjugation takes D(h) to D(h^-1).
+
+Character invariance under conjugation therefore gives:
+
+chi(D(h)) = chi(D(h))^-1
+
+Hence chi(D(h))^2 = 1.
+
+If epsilon D(h) belongs to the double cover, then
+
+epsilon^2 chi(D(h)) = 1.
+
+Consequently epsilon^4 = 1.
+
+The scalar phase is a root of unity and has zero
+valuation at every finite prime.
+
+Status:
+Independent reconstruction of the local scalar
+phase argument completed, conditional on Weil's
+character construction and the Schrödinger formula.
+
+Global rational pairing remains a separate obligation.
