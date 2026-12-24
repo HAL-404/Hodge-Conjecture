@@ -22,5 +22,13 @@
     "status": "withdrawn archived preprint",
     "sha256": "7318472a98297321fc61ab89aff328b72c9c8371ab90515e97bec2adb7223787",
     "bytes": 812107
+  },
+  {
+    "path": "sources/openai/cm-abelian-varieties-revised.pdf",
+    "git_blob_sha1": "21f050785b78ada57073df66a4ee144eb389e769",
+    "revision": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "status": "revised restricted preprint",
+    "sha256": "6e3e66a407773ad5091d4cb48d9b4dc55a69c58fb0948a88daf19f3bb21bf27b",
+    "bytes": 427045
   }
 ]

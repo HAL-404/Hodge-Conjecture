@@ -12,6 +12,8 @@ Links indicate research leads, not independently verified conclusions. OpenAI re
 
 Source Git blob IDs verified equal to imported blobs. See [manifest](manifest.json) and run python3 scripts/verify_sources.py on a checked-out tree to verify source identity against pinned SHA-256 digests and Git blob IDs.
 
+The [Oct 6 revised CM preprint](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026) is also mirrored as [revised PDF](openai/cm-abelian-varieties-revised.pdf). Its upstream version note identifies citation updates; the Sep 30 version remains archived. The revised edition is the paper named by Lean doc 032.
+
 ## GitHub and formalization
 - [OpenAI math](https://github.com/openai/math) — main AI source archive.
 - [CM Lean scope](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/032.md) — selected theorem, not universal conjecture.
