@@ -12,4 +12,7 @@ for record in records:
     blob = hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
     if blob != record["git_blob_sha1"]:
         raise SystemExit(f"Source mismatch: {record['path']}")
-    print(f"{hashlib.sha256(data).hexdigest()}  {record['path']}")
+    digest = hashlib.sha256(data).hexdigest()
+    if digest != record["sha256"] or len(data) != record["bytes"]:
+        raise SystemExit(f"SHA-256 or length mismatch: {record['path']}")
+    print(f"{digest}  {record['path']}")

@@ -10,7 +10,7 @@ Links indicate research leads, not independently verified conclusions. OpenAI re
 | [Weil classes and Hodge classes on abelian powers, Oct 6 2026](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Weil-classes-and-Hodge-classes-on-abelian-powers-October-6-2026) | [PDF](openai/abelian-powers.pdf) | Restricted claim; depends on CM theorem |
 | [Algebraicity of Weil classes on split abelian eightfolds, Sep 18 2026](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Algebraicity-of-Weil-classes-on-split-abelian-eightfolds-September-18-2026/paper.pdf) | [ARCHIVED WITHDRAWN PDF](openai/WITHDRAWN-eightfolds.pdf) | Withdrawn Oct 6 2026; never cite as established proof |
 
-Source Git blob IDs verified equal to imported blobs. See [manifest](manifest.json) and run python3 scripts/verify_sources.py on a checked-out tree to verify source identity and print SHA-256 digests.
+Source Git blob IDs verified equal to imported blobs. See [manifest](manifest.json) and run python3 scripts/verify_sources.py on a checked-out tree to verify source identity against pinned SHA-256 digests and Git blob IDs.
 
 ## GitHub and formalization
 - [OpenAI math](https://github.com/openai/math) — main AI source archive.
