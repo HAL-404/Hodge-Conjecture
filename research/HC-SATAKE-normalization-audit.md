@@ -1,54 +1,59 @@
-# Satake normalization audit
+# Independent Satake Normalization Audit
 
 ## Source
 
 The rational Hodge conjecture for CM abelian varieties
-Revised manuscript
-Proposition 6.3, Equation (6.5)
+OpenAI, revised manuscript
+Proposition 6.3, Equation (6.5), page 39
 
-## Status
+## Final status
 
-Symbolic discrepancy confirmed against extracted text.
-Original printed coefficients awaiting visual verification.
+RESOLVED: ORIGINAL MANUSCRIPT CORRECT
 
-## Independent reconstruction
+## Investigation
 
-Assuming unnormalized lattice characteristic functions:
+PDF text extraction obscured the grouping parentheses
+in Equation (6.5), creating an apparent discrepancy
+in the normalization coefficients.
+
+Independent lattice counting and symbolic arithmetic
+produced the following expanded expressions:
 
 T1 b0 = q^(1/2)(q+1)b0 + q^(5/2)b1
 
 T2 b0 = q b0 + (q^3+q^2)b1
 
-Dq b0 = q^(3/2)b1
+T3 b0 = Dq b0
 
-## Extracted coefficients
+## Primary-source confirmation
 
-T1: q^2 instead of q^(5/2)
+Visual inspection of the original PDF established
+that Equation (6.5) actually reads:
 
-T2: q^2+q instead of q^3+q^2
+T1 b0 = q^(1/2)((q+1)b0 + q^2 b1)
+
+T2 b0 = q(b0 + (q^2+q)b1)
+
+T3 b0 = Dq b0
+
+These expressions are identical to the independently
+reconstructed expanded expressions.
 
 ## Verification
 
-scripts/cm_satake_normalization.py
+- Radial basis definitions confirmed.
+- Normalized representation confirmed.
+- Lattice incidence counts independently replicated.
+- Symbolic polynomial substitution passed.
+- Original printed equation visually confirmed.
 
-Both reconstructed expressions reproduce the claimed
-Satake symmetric-polynomial values.
+## Conclusion
 
-Both alternative extracted expressions fail to reproduce
-those values symbolically.
+No manuscript correction is required for Equation (6.5).
 
-## Preliminary conclusion
+The apparent discrepancy resulted from PDF text
+extraction, not a mathematical error.
 
-Possible local normalization error or PDF extraction issue.
-
-The independently reconstructed coefficients appear to
-preserve the intended downstream Satake parameter.
-
-This finding does not disprove the principal theorem.
-
-## Outstanding obligations
-
-- Inspect original printed equation.
-- Confirm definitions of b0 and b1.
-- Verify the local representation normalization.
-- Determine whether a manuscript correction is required.
+This audit verifies the local normalization calculation.
+It does not independently certify all of Proposition 6.3
+or the principal CM Hodge theorem.

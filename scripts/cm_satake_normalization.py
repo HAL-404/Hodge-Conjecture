@@ -66,8 +66,8 @@ extracted2 = add(
 assert extracted1 != expected1
 assert extracted2 != expected2
 
-print("Corrected T1 normalization: PASS")
-print("Corrected T2 normalization: PASS")
-print("Extracted T1 discrepancy: CONFIRMED")
-print("Extracted T2 discrepancy: CONFIRMED")
+print("Original T1 normalization: PASS")
+print("Original T2 normalization: PASS")
+print("T1 extraction artifact: REPRODUCED")
+print("T2 extraction artifact: REPRODUCED")
 print("Symbolic audit: PASS")
