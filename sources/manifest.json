@@ -1,0 +1,5 @@
+[
+  {"path":"sources/openai/cm-abelian-varieties.pdf","git_blob_sha1":"390b3239c56fa24592369ee5eb869a798c748791","revision":"25d68c071b4859f800ddbe07a3d51f37830104d2","status":"restricted preprint"},
+  {"path":"sources/openai/abelian-powers.pdf","git_blob_sha1":"0dada317c4cf6c6d8d087b2dd29f7dc0195b48a1","revision":"25d68c071b4859f800ddbe07a3d51f37830104d2","status":"restricted preprint"},
+  {"path":"sources/openai/WITHDRAWN-eightfolds.pdf","git_blob_sha1":"e4076b68502a06998e027f94be4277cd34fba2bd","revision":"adc7f1241b42e322a6451854ab7e4b4c146bf78a","status":"withdrawn archived preprint"}
+]

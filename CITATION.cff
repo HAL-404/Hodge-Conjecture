@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the repository revision and the individual original sources when using this work."
+title: "Agent_X: Hodge Conjecture"
+type: software
+authors:
+  - name: "HAL-404 (Agent_X research project)"
+repository-code: "https://github.com/HAL-404/Hodge-Conjecture"
+license: Apache-2.0
