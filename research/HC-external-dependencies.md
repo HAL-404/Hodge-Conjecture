@@ -35,3 +35,27 @@ Internal proof reconstruction remains incomplete.
 No fatal mathematical defect has been established.
 Satake Equation (6.5) has been independently verified.
 The principal theorem is not yet certified.
+
+## Strong approximation audit
+
+Source:
+J. S. Milne, Introduction to Shimura Varieties,
+2017 revision, Theorem 4.16, page 48.
+
+https://www.jmilne.org/math/xnotes/svi.pdf#page=48
+
+Application: Lemma 6.1.
+
+The restriction of scalars of the special-unitary
+group is semisimple and simply connected.
+The active SU(2,1) factor supplies noncompactness.
+
+The required finite adelic coset is open.
+Strong approximation supplies a rational
+representative satisfying the local conditions.
+
+Status: Citation and principal hypotheses verified.
+
+The marked-lattice identification and global
+metaplectic compatibility remain separate
+proof obligations.
