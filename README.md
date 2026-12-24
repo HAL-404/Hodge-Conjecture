@@ -37,7 +37,7 @@ lean --version
 lean lean/TraceSigns.lean
 ```
 
-The Lean candidate is not yet kernel-checked by Agent_X. It uses core Lean rather than Mathlib; the full geometric formalization will be a separate phase.
+The four elementary Lean lemmas passed the first [GitHub Actions verification run](https://github.com/HAL-404/Hodge-Conjecture/actions/runs/51507035571). See the [ verification record](verification/HC-001-2026-12-23.md) for scope and limitations. This uses core Lean rather than Mathlib; the full geometric formalization will be a separate phase.
 
 ## Collaboration and licensing
 
